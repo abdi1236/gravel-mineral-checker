@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN001",
+        "NAME": "Northern Gravel Deposit",
+        "RESOURCE_TYPE": "gravel",
+        "COUNTY": "St. Louis",
+        "DESCRIPTION": "High quality construction gravel",
+        "SIZE_ACRES": 45.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-92.1, 47.5], [-92.0, 47.5], [-92.0, 47.4], [-92.1, 47.4], [-92.1, 47.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN002",
+        "NAME": "Lakeside Sand Quarry",
+        "RESOURCE_TYPE": "sand",
+        "COUNTY": "Hennepin",
+        "DESCRIPTION": "Fine grain sand suitable for construction",
+        "SIZE_ACRES": 32.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-93.3, 45.0], [-93.2, 45.0], [-93.2, 44.9], [-93.3, 44.9], [-93.3, 45.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN003",
+        "NAME": "Granite Ridge",
+        "RESOURCE_TYPE": "rock",
+        "COUNTY": "Itasca",
+        "DESCRIPTION": "High quality granite for construction and decorative use",
+        "SIZE_ACRES": 78.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-93.5, 47.2], [-93.4, 47.2], [-93.4, 47.1], [-93.5, 47.1], [-93.5, 47.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN004",
+        "NAME": "Peat Bog Reserve",
+        "RESOURCE_TYPE": "peat",
+        "COUNTY": "St. Louis",
+        "DESCRIPTION": "Natural peat bog with high organic content",
+        "SIZE_ACRES": 120.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-92.3, 47.6], [-92.2, 47.6], [-92.2, 47.5], [-92.3, 47.5], [-92.3, 47.6]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN005",
+        "NAME": "Iron Range Deposit",
+        "RESOURCE_TYPE": "mineral",
+        "COUNTY": "St. Louis",
+        "DESCRIPTION": "Iron ore deposit with high concentration",
+        "SIZE_ACRES": 156.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-92.5, 47.7]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN006",
+        "NAME": "Metro Sand Pit",
+        "RESOURCE_TYPE": "sand",
+        "COUNTY": "Ramsey",
+        "DESCRIPTION": "Construction grade sand",
+        "SIZE_ACRES": 28.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.1, 45.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN007",
+        "NAME": "Dakota Gravel Works",
+        "RESOURCE_TYPE": "gravel",
+        "COUNTY": "Dakota",
+        "DESCRIPTION": "Mixed gravel for road construction",
+        "SIZE_ACRES": 42.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-93.2, 44.7], [-93.1, 44.7], [-93.1, 44.6], [-93.2, 44.6], [-93.2, 44.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN008",
+        "NAME": "Anoka River Sand",
+        "RESOURCE_TYPE": "sand",
+        "COUNTY": "Anoka",
+        "DESCRIPTION": "River sand deposits",
+        "SIZE_ACRES": 35.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.4, 45.2]
+      }
+    }
+  ]
+}

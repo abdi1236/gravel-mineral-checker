@@ -1,0 +1,40 @@
+{
+  "parcels": [
+    {
+      "parcelId": "123456789",
+      "county": "Hennepin",
+      "acres": 5.2,
+      "zoning": "Residential",
+      "assessedValue": "$250,000",
+      "owner": "John Doe",
+      "coordinates": {
+        "lat": 45.0213,
+        "lng": -93.4687
+      }
+    },
+    {
+      "parcelId": "987654321",
+      "county": "Ramsey",
+      "acres": 12.8,
+      "zoning": "Agricultural",
+      "assessedValue": "$180,000",
+      "owner": "Jane Smith",
+      "coordinates": {
+        "lat": 44.9537,
+        "lng": -93.0900
+      }
+    },
+    {
+      "parcelId": "456789123",
+      "county": "Dakota",
+      "acres": 8.5,
+      "zoning": "Commercial",
+      "assessedValue": "$420,000",
+      "owner": "Minnesota LLC",
+      "coordinates": {
+        "lat": 44.7394,
+        "lng": -93.1283
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Star Quarry",
+        "resource_type": "gravel",
+        "owner": "Minnesota Aggregates Inc.",
+        "status": "active",
+        "distance_km": 3.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.4587, 45.0313]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lakeside Stone & Gravel",
+        "resource_type": "limestone",
+        "owner": "Midwest Materials LLC",
+        "status": "active",
+        "distance_km": 5.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.0800, 44.9637]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Valley Rock Quarry",
+        "resource_type": "sand",
+        "owner": "Valley Aggregates",
+        "status": "active",
+        "distance_km": 8.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.1383, 44.7494]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Riverside Mining",
+        "resource_type": "gravel",
+        "owner": "River Resources Co.",
+        "status": "inactive",
+        "distance_km": 4.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.2283, 44.8894]
+      }
+    }
+  ]
+}

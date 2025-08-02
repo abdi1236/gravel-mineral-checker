@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN001",
+        "NAME": "Northern Gravel Deposit",
+        "RESOURCE_TYPE": "gravel",
+        "COUNTY": "St. Louis",
+        "DESCRIPTION": "High quality construction gravel",
+        "SIZE_ACRES": 45.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-92.1, 47.5], [-92.0, 47.5], [-92.0, 47.4], [-92.1, 47.4], [-92.1, 47.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN002",
+        "NAME": "Central Sand Quarry",
+        "resource_type": "sand",
+        "county": "Hennepin",
+        "status": "Active",
+        "owner": "Minnesota Aggregates Inc.",
+        "permit_id": "HP-2023-45",
+        "annual_production": "250,000 tons"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.2, 45.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN003",
+        "NAME": "Southern Limestone Area",
+        "RESOURCE_TYPE": "limestone",
+        "COUNTY": "Dakota",
+        "DESCRIPTION": "Medium grade limestone deposit",
+        "SIZE_ACRES": 120.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-93.1, 44.5], [-93.0, 44.5], [-93.0, 44.4], [-93.1, 44.4], [-93.1, 44.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN004",
+        "NAME": "Eastern Clay Pit",
+        "resource_type": "clay",
+        "county": "Ramsey",
+        "status": "Inactive",
+        "owner": "Minnesota Clay Works",
+        "permit_id": "RC-2020-12",
+        "annual_production": "0 tons (inactive)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.0, 45.0]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ID": "MN005",
+        "NAME": "Western Peat Bog",
+        "RESOURCE_TYPE": "peat",
+        "COUNTY": "Anoka",
+        "DESCRIPTION": "High quality horticultural peat",
+        "SIZE_ACRES": 85.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-93.5, 45.2], [-93.4, 45.2], [-93.4, 45.1], [-93.5, 45.1], [-93.5, 45.2]]]
+      }
+    }
+  ]
+}

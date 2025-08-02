@@ -1,0 +1,24 @@
+{
+  "mn_geospatial_commons": {},
+  "mn_dnr": {
+    "lease_sales_areas": {
+      "source_url": "https://www.dnr.state.mn.us/lands_minerals/leasesale/index.html",
+      "download_url": "https://files.dnr.state.mn.us/lands_minerals/leasesale/mmlease_sale_2017_gis_data.zip",
+      "local_zip": "/Users/abdisalah/CascadeProjects/gravel-mineral-checker/data/cache/mn_dnr/lease_sales_areas/mmlease_sale_2017_gis_data.zip",
+      "local_shp": "/Users/abdisalah/CascadeProjects/gravel-mineral-checker/data/cache/mn_dnr/lease_sales_areas/extracted/mmlease_sale_2017_gis_data/mmlease_sale_2017_gis_data/gis_data/mmlease_sale_2017_results.shp",
+      "geojson": "/Users/abdisalah/CascadeProjects/gravel-mineral-checker/data/processed/mn_dnr_lease_sales_areas.geojson",
+      "last_updated": "2025-07-16 01:09:54"
+    }
+  },
+  "mn_geological_survey": {},
+  "usgs": {},
+  "blm": {},
+  "county_gis": {
+    "dakota": {
+      "source_url": "https://gis.co.dakota.mn.us/arcgis/rest/services",
+      "query_url": "https://gis.co.dakota.mn.us/arcgis/rest/services/query",
+      "geojson": "/Users/abdisalah/CascadeProjects/gravel-mineral-checker/data/processed/county_dakota_parcels.geojson",
+      "last_updated": "2025-07-14 11:18:46"
+    }
+  }
+}

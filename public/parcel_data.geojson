@@ -1,0 +1,120 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "123456789",
+        "owner": "John Smith",
+        "county": "Hennepin",
+        "acreage": 5.2,
+        "mineral_rights": "Yes",
+        "surface_rights": "Yes",
+        "address": "123 Main St, Minneapolis, MN 55401",
+        "zoning": "Residential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.25, 44.95],
+          [-93.24, 44.95],
+          [-93.24, 44.96],
+          [-93.25, 44.96],
+          [-93.25, 44.95]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "987654321",
+        "owner": "Jane Doe",
+        "county": "Anoka",
+        "acreage": 10.7,
+        "mineral_rights": "No",
+        "surface_rights": "Yes",
+        "address": "456 Oak Lane, Anoka, MN 55303",
+        "zoning": "Agricultural"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.35, 45.15],
+          [-93.34, 45.15],
+          [-93.34, 45.16],
+          [-93.35, 45.16],
+          [-93.35, 45.15]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "456789123",
+        "owner": "Robert Johnson",
+        "county": "Dakota",
+        "acreage": 8.3,
+        "mineral_rights": "Yes",
+        "surface_rights": "Yes",
+        "address": "789 Pine Road, Eagan, MN 55123",
+        "zoning": "Rural Residential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.15, 44.75],
+          [-93.14, 44.75],
+          [-93.14, 44.76],
+          [-93.15, 44.76],
+          [-93.15, 44.75]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "789123456",
+        "owner": "Mary Williams",
+        "county": "Washington",
+        "acreage": 15.2,
+        "mineral_rights": "Unknown",
+        "surface_rights": "Yes",
+        "address": "321 River View, Stillwater, MN 55082",
+        "zoning": "Agricultural"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-92.85, 45.05],
+          [-92.84, 45.05],
+          [-92.84, 45.06],
+          [-92.85, 45.06],
+          [-92.85, 45.05]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "654321987",
+        "owner": "James Brown",
+        "county": "Olmsted",
+        "acreage": 12.8,
+        "mineral_rights": "Yes",
+        "surface_rights": "Yes",
+        "address": "567 County Road 7, Rochester, MN 55902",
+        "zoning": "Rural"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-92.55, 44.05],
+          [-92.54, 44.05],
+          [-92.54, 44.06],
+          [-92.55, 44.06],
+          [-92.55, 44.05]
+        ]]
+      }
+    }
+  ]
+}

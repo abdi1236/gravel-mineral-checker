@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravel Mineral Checker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-mountain"></i> Gravel Mineral Checker</h1>
+            <p>Discover the hidden value in your land</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-container">
+                <h2>Is there a gravel pit under your feet?</h2>
+                <p>Enter your property address or parcel ID to find out if your land contains valuable mineral deposits.</p>
+                
+                <div class="search-box">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="address">Search by Address</button>
+                        <button class="tab-btn" data-tab="parcel">Search by Parcel ID</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="address-tab">
+                        <input type="text" id="address-input" placeholder="Enter your property address...">
+                        <button id="address-search-btn" class="search-btn">Check My Land</button>
+                    </div>
+                    
+                    <div class="tab-content" id="parcel-tab">
+                        <input type="text" id="parcel-input" placeholder="Enter your parcel ID...">
+                        <button id="parcel-search-btn" class="search-btn">Check My Land</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="results-section hidden" id="results-section">
+            <div class="results-container">
+                <h2>Your Land Assessment Results</h2>
+                <div class="map-container">
+                    <div id="map"></div>
+                    <div class="map-controls">
+                        <div class="filter-container">
+                            <label for="county-filter">County:</label>
+                            <select id="county-filter">
+                                <option value="">All Counties</option>
+                                <option value="St. Louis">St. Louis</option>
+                                <option value="Hennepin">Hennepin</option>
+                                <option value="Ramsey">Ramsey</option>
+                                <option value="Dakota">Dakota</option>
+                                <option value="Anoka">Anoka</option>
+                                <option value="Itasca">Itasca</option>
+                            </select>
+                            
+                            <label for="deposit-filter">Deposit Type:</label>
+                            <select id="deposit-filter">
+                                <option value="">All Types</option>
+                                <option value="gravel">Gravel</option>
+                                <option value="sand">Sand</option>
+                                <option value="rock">Rock</option>
+                                <option value="peat">Peat</option>
+                                <option value="mineral">Mineral</option>
+                            </select>
+                            
+                            <button id="apply-filters-btn" class="filter-btn">Apply Filters</button>
+                            <button id="reset-filters-btn" class="filter-btn secondary">Reset</button>
+                        </div>
+                        <div id="data-loading" class="data-loading hidden">
+                            <div class="loader"></div>
+                            <span>Loading mineral data...</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="results-details">
+                    <div class="result-card">
+                        <h3>Resource Potential</h3>
+                        <div id="resource-results">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <h3>Nearby Quarries</h3>
+                        <div id="quarry-results">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <h3>Property Information</h3>
+                        <div id="property-results">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <h3>Lease Potential</h3>
+                        <div id="lease-results">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-container">
+                    <h3>Want to learn more about leasing your land?</h3>
+                    <p>Our experts can help you understand your options and maximize your land's value.</p>
+                    <button class="cta-btn">Get Expert Advice</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="info-section">
+            <h2>Why Check Your Land?</h2>
+            <div class="info-cards">
+                <div class="info-card">
+                    <i class="fas fa-coins"></i>
+                    <h3>Potential Income</h3>
+                    <p>Landowners can earn significant royalties by leasing their land to mining operations.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>High Demand</h3>
+                    <p>Gravel, sand, and crushed rock are essential for construction and infrastructure projects.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Unknown Value</h3>
+                    <p>Many landowners don't realize their property contains valuable mineral deposits.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Gravel Mineral Checker | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            <p class="disclaimer">This tool provides preliminary assessments based on available data. Professional evaluation is recommended before making any decisions.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Expert Advice Request</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Information</label>
+                    <textarea id="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="constants.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Direct fix for tab buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    const tabId = this.getAttribute('data-tab');
+                    console.log('Tab clicked:', tabId);
+                    
+                    // Update active button
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Update active content
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    document.getElementById(`${tabId}-tab`).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

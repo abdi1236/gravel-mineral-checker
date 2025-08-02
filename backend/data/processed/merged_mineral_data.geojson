@@ -1,0 +1,685 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.25434007233245,
+          44.9878270820611
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "name": "Sample Limestone Deposit 1",
+        "county": "Hennepin",
+        "resource_type": "limestone",
+        "status": "pending",
+        "owner": "Sample Mining Co. 17",
+        "permit_id": "PERMIT-24456",
+        "annual_production": "8871 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.21815046967012,
+              44.95641516382499
+            ],
+            [
+              -93.19563351436469,
+              44.95641516382499
+            ],
+            [
+              -93.19563351436469,
+              44.97893211913043
+            ],
+            [
+              -93.21815046967012,
+              44.97893211913043
+            ],
+            [
+              -93.21815046967012,
+              44.95641516382499
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "name": "Sample Gravel Deposit 2",
+        "county": "Hennepin",
+        "resource_type": "gravel",
+        "status": "active",
+        "owner": "Sample Mining Co. 31",
+        "permit_id": "PERMIT-93364",
+        "annual_production": "25279 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.30684562519215,
+          44.90253340477993
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "name": "Sample Gravel Deposit 3",
+        "county": "Hennepin",
+        "resource_type": "gravel",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 91",
+        "permit_id": "PERMIT-41163",
+        "annual_production": "26707 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.27055132089151,
+              45.07575034873855
+            ],
+            [
+              -93.22818058204936,
+              45.07575034873855
+            ],
+            [
+              -93.22818058204936,
+              45.118121087580704
+            ],
+            [
+              -93.27055132089151,
+              45.118121087580704
+            ],
+            [
+              -93.27055132089151,
+              45.07575034873855
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "name": "Sample Sand Deposit 4",
+        "county": "Hennepin",
+        "resource_type": "sand",
+        "status": "pending",
+        "owner": "Sample Mining Co. 87",
+        "permit_id": "PERMIT-48169",
+        "annual_production": "34637 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.03689580647367,
+          45.050627395328384
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "name": "Sample Gravel Deposit 5",
+        "county": "Ramsey",
+        "resource_type": "gravel",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 15",
+        "permit_id": "PERMIT-66263",
+        "annual_production": "41001 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.16709861410476,
+          45.08878725214702
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "name": "Sample Rock Deposit 6",
+        "county": "Ramsey",
+        "resource_type": "rock",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 20",
+        "permit_id": "PERMIT-13613",
+        "annual_production": "46764 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.02164826975005,
+          45.00559662746203
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "name": "Sample Sand Deposit 7",
+        "county": "Ramsey",
+        "resource_type": "sand",
+        "status": "pending",
+        "owner": "Sample Mining Co. 89",
+        "permit_id": "PERMIT-22018",
+        "annual_production": "42945 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0970186390133,
+          44.950480376756005
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "name": "Sample Peat Deposit 8",
+        "county": "Ramsey",
+        "resource_type": "peat",
+        "status": "pending",
+        "owner": "Sample Mining Co. 46",
+        "permit_id": "PERMIT-91903",
+        "annual_production": "21068 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9792338393922,
+          44.73037423891177
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "name": "Sample Gravel Deposit 9",
+        "county": "Dakota",
+        "resource_type": "gravel",
+        "status": "active",
+        "owner": "Sample Mining Co. 99",
+        "permit_id": "PERMIT-46312",
+        "annual_production": "10045 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.07117944441576,
+          44.66148554302138
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "name": "Sample Clay Deposit 10",
+        "county": "Dakota",
+        "resource_type": "clay",
+        "status": "pending",
+        "owner": "Sample Mining Co. 93",
+        "permit_id": "PERMIT-94400",
+        "annual_production": "33964 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.99728663221649,
+              44.62895222246898
+            ],
+            [
+              -92.95510977132841,
+              44.62895222246898
+            ],
+            [
+              -92.95510977132841,
+              44.671129083357044
+            ],
+            [
+              -92.99728663221649,
+              44.671129083357044
+            ],
+            [
+              -92.99728663221649,
+              44.62895222246898
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "name": "Sample Rock Deposit 11",
+        "county": "Dakota",
+        "resource_type": "rock",
+        "status": "pending",
+        "owner": "Sample Mining Co. 5",
+        "permit_id": "PERMIT-22055",
+        "annual_production": "22924 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.92757121285864,
+              44.70650005598988
+            ],
+            [
+              -92.90373055634926,
+              44.70650005598988
+            ],
+            [
+              -92.90373055634926,
+              44.73034071249924
+            ],
+            [
+              -92.92757121285864,
+              44.73034071249924
+            ],
+            [
+              -92.92757121285864,
+              44.70650005598988
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "name": "Sample Gravel Deposit 12",
+        "county": "Dakota",
+        "resource_type": "gravel",
+        "status": "active",
+        "owner": "Sample Mining Co. 3",
+        "permit_id": "PERMIT-41025",
+        "annual_production": "21801 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.19709472843918,
+          45.29904204512708
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "name": "Sample Gravel Deposit 13",
+        "county": "Anoka",
+        "resource_type": "gravel",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 73",
+        "permit_id": "PERMIT-94049",
+        "annual_production": "16782 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.3048538857661,
+              45.31546835008328
+            ],
+            [
+              -93.24721547991639,
+              45.31546835008328
+            ],
+            [
+              -93.24721547991639,
+              45.37310675593298
+            ],
+            [
+              -93.3048538857661,
+              45.37310675593298
+            ],
+            [
+              -93.3048538857661,
+              45.31546835008328
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "name": "Sample Clay Deposit 14",
+        "county": "Anoka",
+        "resource_type": "clay",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 3",
+        "permit_id": "PERMIT-99035",
+        "annual_production": "2579 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.27717920166968,
+              45.27825132051782
+            ],
+            [
+              -93.25012045863978,
+              45.27825132051782
+            ],
+            [
+              -93.25012045863978,
+              45.30531006354773
+            ],
+            [
+              -93.27717920166968,
+              45.30531006354773
+            ],
+            [
+              -93.27717920166968,
+              45.27825132051782
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "name": "Sample Limestone Deposit 15",
+        "county": "Anoka",
+        "resource_type": "limestone",
+        "status": "active",
+        "owner": "Sample Mining Co. 90",
+        "permit_id": "PERMIT-27032",
+        "annual_production": "5115 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.6515751096363,
+              47.58334281697049
+            ],
+            [
+              -92.60638458945533,
+              47.58334281697049
+            ],
+            [
+              -92.60638458945533,
+              47.628533337151445
+            ],
+            [
+              -92.6515751096363,
+              47.628533337151445
+            ],
+            [
+              -92.6515751096363,
+              47.58334281697049
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "name": "Sample Peat Deposit 16",
+        "county": "St. Louis",
+        "resource_type": "peat",
+        "status": "pending",
+        "owner": "Sample Mining Co. 99",
+        "permit_id": "PERMIT-43623",
+        "annual_production": "14144 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.59404791429772,
+          47.51669679971173
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "name": "Sample Rock Deposit 17",
+        "county": "St. Louis",
+        "resource_type": "rock",
+        "status": "inactive",
+        "owner": "Sample Mining Co. 59",
+        "permit_id": "PERMIT-87450",
+        "annual_production": "31003 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.61432107680864,
+              47.51155163072244
+            ],
+            [
+              -92.59431071104373,
+              47.51155163072244
+            ],
+            [
+              -92.59431071104373,
+              47.531561996487326
+            ],
+            [
+              -92.61432107680864,
+              47.531561996487326
+            ],
+            [
+              -92.61432107680864,
+              47.51155163072244
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "name": "Sample Limestone Deposit 18",
+        "county": "St. Louis",
+        "resource_type": "limestone",
+        "status": "pending",
+        "owner": "Sample Mining Co. 74",
+        "permit_id": "PERMIT-46790",
+        "annual_production": "9082 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -92.53352865887469,
+              47.571157589466296
+            ],
+            [
+              -92.48671631230302,
+              47.571157589466296
+            ],
+            [
+              -92.48671631230302,
+              47.617969936037966
+            ],
+            [
+              -92.53352865887469,
+              47.617969936037966
+            ],
+            [
+              -92.53352865887469,
+              47.571157589466296
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "name": "Sample Limestone Deposit 19",
+        "county": "St. Louis",
+        "resource_type": "limestone",
+        "status": "pending",
+        "owner": "Sample Mining Co. 9",
+        "permit_id": "PERMIT-12784",
+        "annual_production": "41762 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.56873446015382,
+              47.501897020005856
+            ],
+            [
+              -93.51892882230507,
+              47.501897020005856
+            ],
+            [
+              -93.51892882230507,
+              47.551702657854605
+            ],
+            [
+              -93.56873446015382,
+              47.551702657854605
+            ],
+            [
+              -93.56873446015382,
+              47.501897020005856
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "name": "Sample Limestone Deposit 20",
+        "county": "Itasca",
+        "resource_type": "limestone",
+        "status": "pending",
+        "owner": "Sample Mining Co. 54",
+        "permit_id": "PERMIT-21923",
+        "annual_production": "41809 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.69390149176952,
+          47.56103981693994
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "name": "Sample Clay Deposit 21",
+        "county": "Itasca",
+        "resource_type": "clay",
+        "status": "active",
+        "owner": "Sample Mining Co. 68",
+        "permit_id": "PERMIT-36596",
+        "annual_production": "18512 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -93.56628305317224,
+              47.532969344858124
+            ],
+            [
+              -93.54237220218891,
+              47.532969344858124
+            ],
+            [
+              -93.54237220218891,
+              47.55688019584145
+            ],
+            [
+              -93.56628305317224,
+              47.55688019584145
+            ],
+            [
+              -93.56628305317224,
+              47.532969344858124
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "name": "Sample Limestone Deposit 22",
+        "county": "Itasca",
+        "resource_type": "limestone",
+        "status": "active",
+        "owner": "Sample Mining Co. 26",
+        "permit_id": "PERMIT-17584",
+        "annual_production": "38294 tons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.7263312141775,
+          47.50959930932361
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "name": "Sample Limestone Deposit 23",
+        "county": "Itasca",
+        "resource_type": "limestone",
+        "status": "active",
+        "owner": "Sample Mining Co. 96",
+        "permit_id": "PERMIT-26096",
+        "annual_production": "23992 tons"
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "resource_type": "gravel",
+        "name": "North Hennepin Gravel Deposit",
+        "notes": "High quality construction gravel, estimated depth 15-30ft"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.2, 44.9],
+          [-93.1, 44.9],
+          [-93.1, 45.0],
+          [-93.2, 45.0],
+          [-93.2, 44.9]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "resource_type": "sand",
+        "name": "Anoka County Sand Resource",
+        "notes": "Fine grain sand suitable for concrete and construction"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.3, 45.1],
+          [-93.2, 45.1],
+          [-93.2, 45.2],
+          [-93.3, 45.2],
+          [-93.3, 45.1]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "resource_type": "rock",
+        "name": "Dakota County Crushed Rock Zone",
+        "notes": "Limestone and dolomite suitable for aggregate production"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-93.1, 44.7],
+          [-93.0, 44.7],
+          [-93.0, 44.8],
+          [-93.1, 44.8],
+          [-93.1, 44.7]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "resource_type": "gravel",
+        "name": "St. Croix Valley Gravel",
+        "notes": "Mixed gravel and sand deposit, variable quality"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-92.8, 45.0],
+          [-92.7, 45.0],
+          [-92.7, 45.1],
+          [-92.8, 45.1],
+          [-92.8, 45.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "resource_type": "limestone",
+        "name": "Olmsted County Limestone",
+        "notes": "High quality limestone suitable for construction and agricultural lime"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-92.5, 44.0],
+          [-92.4, 44.0],
+          [-92.4, 44.1],
+          [-92.5, 44.1],
+          [-92.5, 44.0]
+        ]]
+      }
+    }
+  ]
+}

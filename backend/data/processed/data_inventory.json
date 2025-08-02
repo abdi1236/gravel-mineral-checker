@@ -1,0 +1,16 @@
+{
+  "mn_geospatial_commons": {
+    "mineral_data": {
+      "last_updated": "2025-07-13T22:56:00",
+      "file_path": "/Users/abdisalah/CascadeProjects/gravel-mineral-checker/backend/data/processed/mn_all_mineral_data.geojson",
+      "feature_count": 8,
+      "counties": ["St. Louis", "Hennepin", "Itasca", "Ramsey", "Dakota", "Anoka"],
+      "resource_types": ["gravel", "sand", "rock", "peat", "mineral"]
+    }
+  },
+  "usgs": {},
+  "mn_dnr": {},
+  "mn_geological_survey": {},
+  "blm": {},
+  "county_gis": {}
+}
